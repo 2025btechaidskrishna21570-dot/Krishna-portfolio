@@ -1,701 +1,325 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Krishna Sharma | Developer Portfolio</title>
-
-    <meta name="description"
-        content="Krishna Sharma - B.Tech CSE student interested in AI, Data Science, DSA and Web Development">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishna Sharma | 3D Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="bg-grid"></div>
 
-    <!-- ================= NAVBAR ================= -->
-
-    <nav class="navbar">
-
-        <div class="logo">
-            Krishna<span>.</span>
-        </div>
-
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#learning">Learning</a>
-            <a href="#contact">Contact</a>
-        </div>
-
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <a href="#home" class="logo">KRISHNA<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
     </nav>
-
-
-    <!-- ================= HERO ================= -->
-
-    <section id="home" class="hero">
-
-        <div class="hero-text">
-
-            <p class="hello">
-                👋 Hello, I'm
-            </p>
-
-            <h1>
-                Krishna Sharma
-            </h1>
-
-            <h2>
-                B.Tech CSE
-                <span>(AI & Data Science)</span>
-            </h2>
-
-            <p class="description">
-                I'm a passionate developer who loves building
-                real-world projects and solving problems with code.
-                I'm currently exploring Data Structures & Algorithms,
-                Web Development, AI and Data Science.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="btn primary">
-                    🚀 View Projects
-                </a>
-
-                <a href="https://github.com/2025btechaidskrishna21570-dot"
-                   class="btn secondary"
-                   target="_blank">
-                    GitHub
-                </a>
-
-            </div>
-
-
-            <div class="social-links">
-
-                <a href="https://github.com/2025btechaidskrishna21570-dot"
-                   target="_blank">
-                    GitHub
-                </a>
-
-                <a href="https://www.linkedin.com/"
-                   target="_blank">
-                    LinkedIn
-                </a>
-
-                <a href="mailto:krishna21570@gmail.com">
-                    Email
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <!-- Developer Code Card -->
-
-        <div class="hero-image">
-
-            <div class="code-card">
-
-                <div class="code-header">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-
-                <div class="code-content">
-
-                    <p>
-                        <span class="purple">const</span>
-                        developer =
-                        <span class="blue">"Krishna"</span>;
-                    </p>
-
-                    <p>
-                        <span class="purple">let</span>
-                        skills = [
-                    </p>
-
-                    <p class="indent">
-                        <span class="green">"Java"</span>,
-                    </p>
-
-                    <p class="indent">
-                        <span class="green">"Python"</span>,
-                    </p>
-
-                    <p class="indent">
-                        <span class="green">"DSA"</span>,
-                    </p>
-
-                    <p class="indent">
-                        <span class="green">"AI & Data Science"</span>
-                    </p>
-
-                    <p>];</p>
-
-                    <p>
-                        <span class="purple">console</span>.
-                        log(
-                        <span class="blue">"Keep Learning 🚀"</span>
-                        );
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= ABOUT ================= -->
-
-    <section id="about" class="section">
-
-        <div class="section-title">
-
-            <p>ABOUT ME</p>
-
-            <h2>
-                Who I Am
-            </h2>
-
-        </div>
-
-
-        <div class="about-card">
-
-            <div class="about-icon">
-                👨‍💻
-            </div>
-
-            <div>
-
-                <p>
-                    I'm currently pursuing B.Tech in Computer Science
-                    Engineering with specialization in AI & Data Science.
-                </p>
-
-                <p>
-                    I enjoy learning Data Structures & Algorithms,
-                    developing web applications and building projects
-                    that solve real-world problems.
-                </p>
-
-                <p>
-                    I'm continuously improving my programming skills
-                    and exploring new technologies to become a better
-                    software developer.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= SKILLS ================= -->
-
-    <section id="skills" class="section">
-
-        <div class="section-title">
-
-            <p>WHAT I KNOW</p>
-
-            <h2>
-                Tech Stack
-            </h2>
-
-        </div>
-
-
-        <div class="skills-grid">
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    💻
-                </div>
-
-                <h3>
-                    Programming Languages
-                </h3>
-
-                <div class="skills">
-
-                    <span>Java</span>
-                    <span>Python</span>
-                    <span>C++</span>
-                    <span>JavaScript</span>
-                    <span>SQL</span>
-
-                </div>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    🌐
-                </div>
-
-                <h3>
-                    Web Development
-                </h3>
-
-                <div class="skills">
-
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-
-                </div>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    🛠️
-                </div>
-
-                <h3>
-                    Tools
-                </h3>
-
-                <div class="skills">
-
-                    <span>Git</span>
-                    <span>GitHub</span>
-                    <span>VS Code</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= PROJECTS ================= -->
-
-    <section id="projects" class="section">
-
-        <div class="section-title">
-
-            <p>MY WORK</p>
-
-            <h2>
-                Featured Projects
-            </h2>
-
-        </div>
-
-
-        <div class="projects-grid">
-
-
-            <!-- ================= PROJECT 1 ================= -->
-
-            <div class="project-card">
-
-                <div class="project-icon">
-                    🌱
-                </div>
-
-                <h3>
-                    EcoVision-AI
-                </h3>
-
-                <p>
-                    An AI-based project focused on solving
-                    real-world environmental problems using
-                    technology and intelligent solutions.
-                </p>
-
-                <div class="project-tech">
-
-                    <span>AI</span>
-                    <span>Python</span>
-
-                </div>
-
-                <div class="project-links">
-
-                    <a href="https://github.com/2025btechaidskrishna21570-dot/EcoVision-AI"
-                       target="_blank">
-                        GitHub →
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- ================= PROJECT 2 ================= -->
-
-            <div class="project-card">
-
-                <div class="project-icon">
-                    📅
-                </div>
-
-                <h3>
-                    Smart Routine Scheduler
-                </h3>
-
-                <p>
-                    A smart scheduling application designed
-                    to help users organize and manage their
-                    daily routines efficiently.
-                </p>
-
-                <div class="project-tech">
-
-                    <span>Java</span>
-                    <span>DSA</span>
-
-                </div>
-
-                <div class="project-links">
-
-                    <a href="https://github.com/2025btechaidskrishna21570-dot/Smart-Routine-Scheduler"
-                       target="_blank">
-                        GitHub →
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- ================= PROJECT 3 ================= -->
-
-            <div class="project-card">
-
-                <div class="project-icon">
-                    🤖
-                </div>
-
-                <h3>
-                    AI Assistant
-                </h3>
-
-                <p>
-                    An AI assistant project designed to answer
-                    user queries and provide useful assistance
-                    for everyday tasks.
-                </p>
-
-                <div class="project-tech">
-
-                    <span>Python</span>
-                    <span>AI</span>
-
-                </div>
-
-                <div class="project-links">
-
-                    <a href="https://github.com/2025btechaidskrishna21570-dot/my-ai"
-                       target="_blank">
-                        GitHub →
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- ================= PROJECT 4 ================= -->
-
-            <div class="project-card">
-
-                <div class="project-icon">
-                    ✅
-                </div>
-
-                <h3>
-                    To-Do List
-                </h3>
-
-                <p>
-                    A simple and responsive task management
-                    application designed to help users organize
-                    their daily tasks.
-                </p>
-
-                <div class="project-tech">
-
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-
-                </div>
-
-                <div class="project-links">
-
-                    <a href="https://github.com/2025btechaidskrishna21570-dot/to-do-list"
-                       target="_blank">
-                        GitHub →
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= GITHUB ================= -->
-
-    <section class="section github-section">
-
-        <div class="section-title">
-
-            <p>MORE ON GITHUB</p>
-
-            <h2>
-                Explore My Code
-            </h2>
-
-        </div>
-
-        <div class="about-card">
-
-            <div class="about-icon">
-                🚀
-            </div>
-
-            <div>
-
-                <p>
-                    I regularly practice programming, build projects
-                    and experiment with new technologies.
-                </p>
-
-                <a href="https://github.com/2025btechaidskrishna21570-dot"
-                   class="btn primary"
-                   target="_blank">
-                    View GitHub Profile →
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= LEARNING ================= -->
-
-    <section id="learning" class="section">
-
-        <div class="section-title">
-
-            <p>GROWING EVERY DAY</p>
-
-            <h2>
-                Currently Learning
-            </h2>
-
-        </div>
-
-
-        <div class="learning-grid">
-
-
-            <div class="learning-card">
-
-                <div class="learning-icon">
-                    🧠
-                </div>
-
-                <div>
-
-                    <h3>
-                        Data Structures & Algorithms
-                    </h3>
-
-                    <p>
-                        Improving problem-solving skills and learning
-                        important algorithms such as sorting,
-                        searching, binary search, merge sort and
-                        quick sort.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="learning-card">
-
-                <div class="learning-icon">
-                    🐍
-                </div>
-
-                <div>
-
-                    <h3>
-                        Python
-                    </h3>
-
-                    <p>
-                        Improving Python programming skills and
-                        building practical projects.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="learning-card">
-
-                <div class="learning-icon">
-                    ⚙️
-                </div>
-
-                <div>
-
-                    <h3>
-                        Backend Development
-                    </h3>
-
-                    <p>
-                        Exploring backend technologies and learning
-                        how modern web applications work.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="learning-card">
-
-                <div class="learning-icon">
-                    🤖
-                </div>
-
-                <div>
-
-                    <h3>
-                        AI / ML
-                    </h3>
-
-                    <p>
-                        Exploring Artificial Intelligence and
-                        Machine Learning concepts.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT ================= -->
-
-    <section id="contact" class="contact">
-
-        <p class="contact-label">
-            LET'S CONNECT
+    <a href="#contact" class="nav-cta">Contact</a>
+  </header>
+
+  <!-- Hero Section (3D Layered Cyberpunk-Minimal) -->
+  <section id="home" class="hero">
+    <div class="hero-bg-text" data-depth="0.03">KRISHNA SHARMA</div>
+
+    <div class="profile-layer" data-depth="0.06">
+      <img src="image/Profile.webp" alt="Krishna Sharma" />
+    </div>
+
+    <div class="hero-overlay">
+      <div class="hero-card hero-card-left tilt-card">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>KRISHNA SHARMA</h1>
+        <p class="role">B.Tech CSE (AI &amp; Data Science)</p>
+        <p class="hero-desc">
+          2nd-year engineering student at Poornima University, Jaipur building AI tools, web apps, and solving DSA problems.
         </p>
-
-        <h2>
-            Let's build something together.
-        </h2>
-
-        <p>
-            I'm always open to learning, collaborating on projects,
-            and discussing new opportunities.
-        </p>
-
-
-        <div class="contact-buttons">
-
-            <a href="mailto:krishna21570@gmail.com"
-               class="btn primary">
-                📧 Email Me
-            </a>
-
-            <a href="https://github.com/2025btechaidskrishna21570-dot"
-               class="btn secondary"
-               target="_blank">
-                GitHub
-            </a>
-
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
         </div>
+      </div>
 
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer>
-
-        <div class="footer-content">
-
-            <h3>
-                Krishna<span>.</span>
-            </h3>
-
-            <p>
-                B.Tech CSE (AI & Data Science)
-            </p>
-
-
-            <div class="footer-links">
-
-                <a href="https://github.com/2025btechaidskrishna21570-dot"
-                   target="_blank">
-                    GitHub
-                </a>
-
-                <a href="https://www.linkedin.com/"
-                   target="_blank">
-                    LinkedIn
-                </a>
-
-                <a href="mailto:krishna21570@gmail.com">
-                    Email
-                </a>
-
-            </div>
-
+      <div class="hero-right-stack">
+        <div class="hero-card focus-card tilt-card">
+          <span class="status-dot"></span>
+          <p class="eyebrow-sm">CURRENTLY FOCUSED ON</p>
+          <h3>Machine Learning, Backend &amp; DSA</h3>
         </div>
+        <div class="hero-card stats-card tilt-card">
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">LeetCode</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">10</span>
+            <span class="stat-label">Live Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">GFG</span>
+            <span class="stat-label">DSA Practice</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- Tech Ticker -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>JAVA • PYTHON • C++ • JAVASCRIPT • SQL • MACHINE LEARNING • DSA • GIT &amp; GITHUB • HTML/CSS • AI TOOLS • </span>
+      <span>JAVA • PYTHON • C++ • JAVASCRIPT • SQL • MACHINE LEARNING • DSA • GIT &amp; GITHUB • HTML/CSS • AI TOOLS • </span>
+    </div>
+  </div>
 
-        <p class="copyright">
-            © 2026 Krishna Sharma. Built with HTML, CSS & JavaScript.
-        </p>
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <p class="section-tag">ABOUT ME</p>
+      <h2 class="section-title">Turning Ideas Into Real Products</h2>
+      <div class="about-grid">
+        <div class="card tilt-card">
+          <p>
+            I'm <strong>Krishna Sharma</strong>, a 2nd-year B.Tech Computer Science (AI &amp; Data Science) student at
+            <strong>Poornima University, Jaipur</strong>. I love building practical, user-friendly applications that solve everyday problems—from AI assistants and detection systems to productivity and finance tools.
+          </p>
+          <p style="margin-top: 12px;">
+            Alongside development, I actively sharpen my problem-solving skills with <strong>50+ LeetCode problems</strong> and consistent practice on <strong>GeeksforGeeks</strong>.
+          </p>
+        </div>
+        <div class="card about-highlights tilt-card">
+          <div class="highlight-item">
+            <span class="highlight-label">University</span>
+            <span class="highlight-value">Poornima University, Jaipur</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-label">Degree</span>
+            <span class="highlight-value">B.Tech CSE (AI &amp; Data Science)</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-label">Problem Solving</span>
+            <span class="highlight-value">50+ LeetCode &amp; GFG</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-label">Deployed Projects</span>
+            <span class="highlight-value">10 Live Apps on Vercel &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    </footer>
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <p class="section-tag">TECH STACK</p>
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="card skill-card tilt-card">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span class="chip">Java</span>
+            <span class="chip">Python</span>
+            <span class="chip">C++</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">SQL</span>
+          </div>
+        </div>
+        <div class="card skill-card tilt-card">
+          <h3>Web Development</h3>
+          <div class="chips">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">Responsive UI</span>
+            <span class="chip">DOM Manipulation</span>
+            <span class="chip">Vercel</span>
+          </div>
+        </div>
+        <div class="card skill-card tilt-card">
+          <h3>AI &amp; Core CS</h3>
+          <div class="chips">
+            <span class="chip">Machine Learning</span>
+            <span class="chip">AI Assistants</span>
+            <span class="chip">Data Structures</span>
+            <span class="chip">Algorithms</span>
+            <span class="chip">Git &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- Projects Section (All 10 Live Projects) -->
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="section-tag">PORTFOLIO</p>
+      <h2 class="section-title">Featured Projects (10)</h2>
+      <div class="projects-grid">
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">01</span><span class="chip">AI / Speech</span></div>
+          <h3>SpeakX</h3>
+          <p>Interactive speech and communication practice platform designed to help users improve fluency and confidence.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
 
-    <!-- ================= JAVASCRIPT ================= -->
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">02</span><span class="chip">AI / Vision</span></div>
+          <h3>EcoVision-AI</h3>
+          <p>AI-powered environmental vision tool focused on smart waste/eco analysis and sustainable insights.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
 
-    <script src="script.js"></script>
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">03</span><span class="chip">Productivity</span></div>
+          <h3>Simple PRD</h3>
+          <p>Clean generator for creating structured Product Requirement Documents quickly for software projects.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
 
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">04</span><span class="chip">Web App</span></div>
+          <h3>Resume Maker</h3>
+          <p>Dynamic resume builder allowing users to input details and generate clean, job-ready resumes instantly.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">05</span><span class="chip">Utility</span></div>
+          <h3>Percentage Calculator</h3>
+          <p>Fast and accurate web calculator for academic marks, discounts, and quick percentage conversions.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">06</span><span class="chip">Productivity</span></div>
+          <h3>To-Do List</h3>
+          <p>Minimal task manager to add, track, complete, and organize daily tasks effortlessly.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">07</span><span class="chip">ML / Safety</span></div>
+          <h3>Cyberbullying Detection</h3>
+          <p>Machine learning project that analyzes text input to identify and flag harmful or abusive content.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">08</span><span class="chip">FinTech</span></div>
+          <h3>Dukandar Khata</h3>
+          <p>Digital ledger web app tailored for local shopkeepers to manage customer credit, debits, and records.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">09</span><span class="chip">Smart Tool</span></div>
+          <h3>Smart Routine Scheduler</h3>
+          <p>Daily planner that helps students and developers organize time blocks and stay consistent with routines.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card tilt-card">
+          <div class="project-top"><span class="project-num">10</span><span class="chip">AI</span></div>
+          <h3>AI Assistant</h3>
+          <p>Conversational AI assistant web app built to answer queries, assist with tasks, and boost productivity.</p>
+          <div class="project-actions">
+            <a href="#" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener" class="muted-link">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience / Coding Journey Section -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <p class="section-tag">EXPERIENCE &amp; ACHIEVEMENTS</p>
+      <h2 class="section-title">Coding Journey</h2>
+      <div class="timeline">
+        <div class="card timeline-item tilt-card">
+          <span class="timeline-date">Ongoing</span>
+          <h3>Problem Solving — LeetCode &amp; GeeksforGeeks</h3>
+          <p>Solved <strong>50+ LeetCode problems</strong> and consistently practice Data Structures &amp; Algorithms on GeeksforGeeks to build strong logical foundations.</p>
+        </div>
+        <div class="card timeline-item tilt-card">
+          <span class="timeline-date">2024 – Present</span>
+          <h3>Independent Developer — 10 Live Projects</h3>
+          <p>Designed, developed, and deployed 10 web and AI-based applications across productivity, fintech, computer vision, and safety domains using Vercel and GitHub.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section">
+    <div class="container">
+      <p class="section-tag">EDUCATION</p>
+      <h2 class="section-title">Academic Background</h2>
+      <div class="card timeline-item tilt-card">
+        <span class="timeline-date">2024 – 2028 (2nd Year)</span>
+        <h3>B.Tech in Computer Science &amp; Engineering (AI &amp; Data Science)</h3>
+        <p><strong>Poornima University, Jaipur</strong> — Focusing on core computer science, artificial intelligence, data science, and software engineering.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-box card tilt-card">
+      <p class="section-tag">GET IN TOUCH</p>
+      <h2>Let's Build Something Together</h2>
+      <p>Open to internships, collaborations, and interesting tech projects.</p>
+      <div class="hero-actions" style="justify-content: center; margin-top: 20px;">
+        <a href="mailto:2025btechaidskrishna21570@poornima.edu.in" class="btn btn-primary">Email Me</a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Krishna Sharma. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-
 </html>

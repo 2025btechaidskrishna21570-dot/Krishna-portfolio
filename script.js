@@ -1,118 +1,45 @@
-// ===============================
-// SMOOTH SCROLL
-// ===============================
+const cursorGlow = document.getElementById("cursorGlow");
 
-document.querySelectorAll('a[href^="#"]').forEach(link => {
+// 3D Hero Parallax + Cursor Glow
+document.addEventListener("mousemove", (e) => {
+  if (cursorGlow) {
+    cursorGlow.style.left = `${e.clientX}px`;
+    cursorGlow.style.top = `${e.clientY}px`;
+  }
 
-    link.addEventListener("click", function (event) {
+  const layers = document.querySelectorAll("[data-depth]");
+  const x = (e.clientX / window.innerWidth - 0.5) * 40;
+  const y = (e.clientY / window.innerHeight - 0.5) * 40;
 
-        event.preventDefault();
-
-        const target = document.querySelector(
-            this.getAttribute("href")
-        );
-
-        if (target) {
-            target.scrollIntoView({
-                behavior: "smooth"
-            });
-        }
-
-    });
-
+  layers.forEach((layer) => {
+    const depth = parseFloat(layer.getAttribute("data-depth")) || 0;
+    const moveX = x * depth * 12;
+    const moveY = y * depth * 12;
+    layer.style.transform = `translateX(calc(-50% + ${moveX}px)) translateY(${moveY}px)`;
+  });
 });
 
-
-// ===============================
-// ACTIVE NAVIGATION
-// ===============================
-
-const sections = document.querySelectorAll("section");
-const navLinks = document.querySelectorAll(".nav-links a");
-
-window.addEventListener("scroll", () => {
-
-    let current = "";
-
-    sections.forEach(section => {
-
-        const sectionTop = section.offsetTop - 150;
-
-        if (window.scrollY >= sectionTop) {
-            current = section.getAttribute("id");
-        }
-
-    });
-
-    navLinks.forEach(link => {
-
-        link.classList.remove("active");
-
-        if (link.getAttribute("href") === `#${current}`) {
-            link.classList.add("active");
-        }
-
-    });
-
+document.addEventListener("mouseleave", () => {
+  document.querySelectorAll("[data-depth]").forEach((layer) => {
+    layer.style.transform = "translateX(-50%) translateY(0px)";
+  });
 });
 
+// 3D Interactive Tilt Effect for Cards
+document.querySelectorAll(".tilt-card").forEach((card) => {
+  card.addEventListener("mousemove", (e) => {
+    const rect = card.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+    const centerX = rect.width / 2;
+    const centerY = rect.height / 2;
+    const rotateX = ((y - centerY) / centerY) * -6;
+    const rotateY = ((x - centerX) / centerX) * 6;
 
-// ===============================
-// SCROLL ANIMATION
-// ===============================
+    card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+  });
 
-const elements = document.querySelectorAll(
-    ".section-title, .about-card, .skill-card, .project-card, .learning-card"
-);
-
-const observer = new IntersectionObserver(
-    (entries) => {
-
-        entries.forEach(entry => {
-
-            if (entry.isIntersecting) {
-                entry.target.classList.add("show");
-            }
-
-        });
-
-    },
-    {
-        threshold: 0.15
-    }
-);
-
-elements.forEach(element => {
-
-    element.classList.add("hidden");
-
-    observer.observe(element);
-
+  card.addEventListener("mouseleave", () => {
+    card.style.transform = "perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0px)";
+  });
 });
-
-
-// ===============================
-// BUTTON CLICK EFFECT
-// ===============================
-
-document.querySelectorAll(".btn").forEach(button => {
-
-    button.addEventListener("click", () => {
-
-        button.style.transform = "scale(0.96)";
-
-        setTimeout(() => {
-            button.style.transform = "";
-        }, 120);
-
-    });
-
-});
-
-
-// ===============================
-// WELCOME MESSAGE
-// ===============================
-
-console.log("👋 Welcome to Krishna Sharma's Portfolio!");
-console.log("🚀 Built with HTML, CSS & JavaScript.");
